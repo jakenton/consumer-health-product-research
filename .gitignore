@@ -1,0 +1,21 @@
+# Microsoft Office temporary files
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Python virtual environments
+.venv/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
